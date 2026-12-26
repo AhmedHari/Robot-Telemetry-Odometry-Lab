@@ -1,0 +1,57 @@
+[
+  {
+    "seq": 1,
+    "left_ticks": 360,
+    "right_ticks": 360,
+    "x_m": 0.20420352248333656,
+    "y_m": 0.0,
+    "heading_deg": 0.0,
+    "range_mm": 900,
+    "battery_mv": 7900,
+    "flags": ""
+  },
+  {
+    "seq": 2,
+    "left_ticks": 360,
+    "right_ticks": 360,
+    "x_m": 0.4084070449666731,
+    "y_m": 0.0,
+    "heading_deg": 0.0,
+    "range_mm": 700,
+    "battery_mv": 7800,
+    "flags": ""
+  },
+  {
+    "seq": 3,
+    "left_ticks": -248,
+    "right_ticks": 248,
+    "x_m": 0.4084070449666731,
+    "y_m": 0.0,
+    "heading_deg": 89.55555555555557,
+    "range_mm": 600,
+    "battery_mv": 7700,
+    "flags": ""
+  },
+  {
+    "seq": 4,
+    "left_ticks": 360,
+    "right_ticks": 360,
+    "x_m": 0.4099910396642713,
+    "y_m": 0.20419737891412937,
+    "heading_deg": 89.55555555555557,
+    "range_mm": 150,
+    "battery_mv": 7050,
+    "flags": "NEAR_OBSTACLE;LOW_BATTERY"
+  },
+  {
+    "seq": 5,
+    "left_ticks": 0,
+    "right_ticks": 0,
+    "x_m": 0.4099910396642713,
+    "y_m": 0.20419737891412937,
+    "heading_deg": 89.55555555555557,
+    "range_mm": 145,
+    "battery_mv": 7000,
+    "flags": "NEAR_OBSTACLE;LOW_BATTERY"
+  }
+]
